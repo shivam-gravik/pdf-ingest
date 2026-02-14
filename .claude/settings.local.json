@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(poetry run python:*)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(ruff check:*)",
+      "Bash(pdf-ingest:*)",
+      "Bash(python3:*)",
+      "WebSearch",
+      "WebFetch(domain:pymupdf.readthedocs.io)",
+      "Bash(pip show:*)",
+      "Bash(pip3 show:*)",
+      "Bash(pip3 install:*)",
+      "Bash(tesseract:*)",
+      "Bash(poetry run ruff check:*)",
+      "Bash(uv run ruff check:*)",
+      "Bash(/opt/homebrew/Caskroom/miniconda/base/bin/conda env list)",
+      "Bash(~/miniconda3/bin/conda env list:*)",
+      "Bash(~/anaconda3/bin/conda env list:*)",
+      "Bash(~/opt/miniconda3/bin/conda env list)",
+      "Bash(~/miniconda3/envs/pdf-ingest/bin/ruff check src/)",
+      "Bash(~/miniconda3/envs/pdf-ingest/bin/python:*)"
+    ]
+  }
+}

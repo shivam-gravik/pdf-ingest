@@ -1,0 +1,16 @@
+input_dir: "./input"
+output_dir: "./output"
+log_level: "INFO"
+skip_blank_pages: false
+image_dpi: 200
+max_workers: 1
+extract_tables: true
+
+ocr:
+  lang: "eng"
+  psm: 6
+  oem: 3
+  timeout: 30
+  min_image_width: 50
+  min_image_height: 50
+  preprocess: true

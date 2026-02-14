@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "pdf-ingest"
+version = "0.1.0"
+description = "PDF ingestion and OCR pipeline for RAG"
+readme = "README.md"
+packages = [{include = "pdf_ingest", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pymupdf = "^1.24.0"
+pytesseract = "^0.3.10"
+pillow = "^10.0.0"
+pydantic = "^2.9.0"
+pyyaml = "^6.0"
+loguru = "^0.7.0"
+tqdm = "^4.66.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+pytest-cov = "^5.0.0"
+ruff = "^0.5.0"
+
+[tool.poetry.scripts]
+pdf-ingest = "pdf_ingest.cli:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
